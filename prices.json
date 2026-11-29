@@ -12,12 +12,12 @@
     }
   },
   "57434": {
-    "value": 3710.0,
+    "value": 4770.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "3710 ₽ за одного",
+    "value_string": "4770 ₽ за одного",
     "discount": {
-      "value": 0.3,
+      "value": 0.1,
       "expiration_date": "2026-12-29",
       "expiration_text": "",
       "original_price": 5300.0
