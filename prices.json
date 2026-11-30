@@ -177,7 +177,7 @@
     "discount": {
       "value": 0.1,
       "expiration_date": "2026-12-01",
-      "expiration_text": "ещё 41 час",
+      "expiration_text": "ещё 40 часов",
       "original_price": 3800.0
     }
   },
