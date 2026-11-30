@@ -567,5 +567,22 @@
     "51600_discount_0.05_2026-11-22": "2026-11-20T19:01:07.408894+00:00",
     "120781_discount_0.1_2026-12-01": "2026-11-28T19:10:56.111647+00:00"
   },
-  "pending": {}
+  "pending": {
+    "57434": {
+      "prepared_at": "2026-11-30T10:20:36.071888+00:00",
+      "price": {
+        "value": 4240.0,
+        "currency": "RUB",
+        "unit_string": "за одного",
+        "value_string": "4240 ₽ за одного",
+        "discount": {
+          "value": 0.2,
+          "expiration_date": "2026-12-29",
+          "expiration_text": "",
+          "original_price": 5300.0
+        }
+      },
+      "discount_key": null
+    }
+  }
 }
