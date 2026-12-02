@@ -191,10 +191,10 @@
     "discount": null
   },
   "109950": {
-    "value": 30000.0,
+    "value": 25000.0,
     "currency": "RUB",
     "unit_string": "",
-    "value_string": "30 000 ₽ ",
+    "value_string": "25 000 ₽ ",
     "discount": null
   },
   "122651": {
