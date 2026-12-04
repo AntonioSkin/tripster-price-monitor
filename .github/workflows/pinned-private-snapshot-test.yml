@@ -1,0 +1,52 @@
+name: Pinned private snapshot test
+on:
+  push:
+    branches: [storage-connectivity-test]
+    paths: ['.github/workflows/pinned-private-snapshot-test.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify synthetic snapshot without logging contents
+        env:
+          STORAGE_TOKEN: ${{ secrets.MONITOR_STORAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, base64, json, tempfile, subprocess, urllib.request
+          token=os.environ.get('STORAGE_TOKEN')
+          if not token: raise SystemExit('Missing credential')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*a,**k): return None
+          def identity():
+              req=urllib.request.Request('https://api.github.com/repos/MelonTravel/monitor-data',headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json'})
+              with urllib.request.build_opener(NoRedirect()).open(req,timeout=20) as r:
+                  d=json.load(r)
+              if d.get('id')!=1483698854 or d.get('private') is not True or d.get('owner',{}).get('type')!='Organization':
+                  raise RuntimeError()
+          ref='988938bbb4a0ec370f6343bca1b3c123c4df7732'
+          import hashlib
+          expected=b'Synthetic batch test; no business data.\n'
+          clean={'PATH':os.environ['PATH'],'GIT_CONFIG_NOSYSTEM':'1','GIT_CONFIG_GLOBAL':'/dev/null','GIT_TERMINAL_PROMPT':'0'}
+          auth={**clean,'GIT_CONFIG_COUNT':'3','GIT_CONFIG_KEY_0':'http.https://github.com/.extraheader','GIT_CONFIG_VALUE_0':'AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+token).encode()).decode(),'GIT_CONFIG_KEY_1':'http.followRedirects','GIT_CONFIG_VALUE_1':'false','GIT_CONFIG_KEY_2':'credential.helper','GIT_CONFIG_VALUE_2':''}
+          try:
+              identity()
+              with tempfile.TemporaryDirectory() as d:
+                  def git(*args,**kw):
+                      r=subprocess.run(['git',*args],cwd=d,env=auth if kw.get('authenticated') else clean,capture_output=True,timeout=90)
+                      if r.returncode: raise RuntimeError()
+                      return r.stdout
+                  git('init','--bare','--quiet')
+                  git('fetch','--quiet','--depth=1','--no-tags','https://github.com/MelonTravel/monitor-data.git',ref,authenticated=True)
+                  if git('rev-parse','FETCH_HEAD').decode().strip()!=ref: raise RuntimeError()
+                  names=git('ls-tree','-r','--name-only',ref).decode().splitlines()
+                  if sorted(names)!=[f'verification/cas/task-{i}.txt' for i in range(1,9)]:raise RuntimeError()
+                  for n in names:
+                      if git('show',ref+':'+n)!=expected:raise RuntimeError()
+              identity()
+          except Exception:
+              raise SystemExit('Private synthetic fetch test failed (details suppressed)')
+          print('Pinned private synthetic snapshot verified: PASS')
+          PY
