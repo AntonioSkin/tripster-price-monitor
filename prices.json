@@ -85,12 +85,12 @@
     }
   },
   "58568": {
-    "value": 23200.0,
+    "value": 24650.0,
     "currency": "RUB",
     "unit_string": "",
-    "value_string": "23 200 ₽ ",
+    "value_string": "24 650 ₽ ",
     "discount": {
-      "value": 0.2,
+      "value": 0.15,
       "expiration_date": "2026-12-29",
       "expiration_text": "",
       "original_price": 29000.0
@@ -214,7 +214,7 @@
     "discount": {
       "value": 0.2,
       "expiration_date": "2026-12-08",
-      "expiration_text": "ещё 27 часов",
+      "expiration_text": "ещё 19 часов",
       "original_price": 28000.0
     }
   },
