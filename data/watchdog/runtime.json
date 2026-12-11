@@ -15,10 +15,10 @@
       "discount": null
     },
     "96862": {
-      "value": 9700.0,
+      "value": 8500.0,
       "currency": "RUB",
       "unit_string": "за одного",
-      "value_string": "9700 ₽ за одного",
+      "value_string": "8500 ₽ за одного",
       "discount": null
     },
     "51584": {
@@ -554,17 +554,5 @@
     "51192_discount_0.25_2026-12-03": "2026-11-30T19:10:39.020327+00:00",
     "59591_discount_0.2_2026-12-08": "2026-12-05T19:16:10.777196+00:00"
   },
-  "pending": {
-    "96862": {
-      "prepared_at": "2026-12-11T04:10:38.285838+00:00",
-      "price": {
-        "value": 8500.0,
-        "currency": "RUB",
-        "unit_string": "за одного",
-        "value_string": "8500 ₽ за одного",
-        "discount": null
-      },
-      "discount_key": null
-    }
-  }
+  "pending": {}
 }
