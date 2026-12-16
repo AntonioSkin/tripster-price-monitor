@@ -216,16 +216,11 @@
     "discount": null
   },
   "109984": {
-    "value": 21250.0,
+    "value": 25000.0,
     "currency": "RUB",
     "unit_string": "",
-    "value_string": "21 250 ₽ ",
-    "discount": {
-      "value": 0.15,
-      "expiration_date": "2026-12-16",
-      "expiration_text": "ещё 4 минуты",
-      "original_price": 25000.0
-    }
+    "value_string": "25 000 ₽ ",
+    "discount": null
   },
   "107412": {
     "value": 5500.0,
