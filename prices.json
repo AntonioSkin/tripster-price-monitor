@@ -249,5 +249,97 @@
     "unit_string": "",
     "value_string": "17 950 ₽ ",
     "discount": null
+  },
+  "135603": {
+    "value": 15750.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "15 750 ₽ ",
+    "discount": {
+      "value": 0.1,
+      "expiration_date": "2026-12-27",
+      "expiration_text": "",
+      "original_price": 17500.0
+    }
+  },
+  "130498": {
+    "value": 19000.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "19 000 ₽ ",
+    "discount": null
+  },
+  "137697": {
+    "value": 27000.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "27 000 ₽ ",
+    "discount": null
+  },
+  "133922": {
+    "value": 19200.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "19 200 ₽ ",
+    "discount": {
+      "value": 0.2,
+      "expiration_date": "2026-12-26",
+      "expiration_text": "ещё 3 дня",
+      "original_price": 24000.0
+    }
+  },
+  "137139": {
+    "value": 39000.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "39 000 ₽ ",
+    "discount": null
+  },
+  "133633": {
+    "value": 18750.0,
+    "currency": "RUB",
+    "unit_string": "за одного",
+    "value_string": "18 750 ₽ за одного",
+    "discount": {
+      "value": 0.25,
+      "expiration_date": "2027-01-06",
+      "expiration_text": "",
+      "original_price": 25000.0
+    }
+  },
+  "132086": {
+    "value": 17000.0,
+    "currency": "RUB",
+    "unit_string": "",
+    "value_string": "17 000 ₽ ",
+    "discount": null
+  },
+  "136921": {
+    "value": 18500.0,
+    "currency": "RUB",
+    "unit_string": "за одного",
+    "value_string": "18 500 ₽ за одного",
+    "discount": null
+  },
+  "54102": {
+    "value": 9000.0,
+    "currency": "RUB",
+    "unit_string": "за одного",
+    "value_string": "9000 ₽ за одного",
+    "discount": null
+  },
+  "136925": {
+    "value": 19000.0,
+    "currency": "RUB",
+    "unit_string": "за одного",
+    "value_string": "19 000 ₽ за одного",
+    "discount": null
+  },
+  "136931": {
+    "value": 4900.0,
+    "currency": "RUB",
+    "unit_string": "за одного",
+    "value_string": "4900 ₽ за одного",
+    "discount": null
   }
 }
