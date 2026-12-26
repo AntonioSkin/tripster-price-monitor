@@ -1,16 +1,16 @@
 {
   "51192": {
-    "value": 4790.0,
+    "value": 4600.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4790 ₽ за одного",
+    "value_string": "4600 ₽ за одного",
     "discount": null
   },
   "57434": {
-    "value": 4750.0,
+    "value": 4500.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4750 ₽ за одного",
+    "value_string": "4500 ₽ за одного",
     "discount": null
   },
   "96862": {
@@ -35,7 +35,7 @@
     "discount": {
       "value": 0.15,
       "expiration_date": "2026-12-29",
-      "expiration_text": "",
+      "expiration_text": "ещё 3 дня",
       "original_price": 9500.0
     }
   },
@@ -82,7 +82,7 @@
     "discount": {
       "value": 0.15,
       "expiration_date": "2026-12-29",
-      "expiration_text": "",
+      "expiration_text": "ещё 3 дня",
       "original_price": 29000.0
     }
   },
@@ -115,10 +115,10 @@
     "discount": null
   },
   "55575": {
-    "value": 4800.0,
+    "value": 4500.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4800 ₽ за одного",
+    "value_string": "4500 ₽ за одного",
     "discount": null
   },
   "54209": {
@@ -258,7 +258,7 @@
     "discount": {
       "value": 0.1,
       "expiration_date": "2026-12-27",
-      "expiration_text": "ещё 25 часов",
+      "expiration_text": "ещё 23 часа",
       "original_price": 17500.0
     }
   },
@@ -277,16 +277,11 @@
     "discount": null
   },
   "133922": {
-    "value": 19200.0,
+    "value": 24000.0,
     "currency": "RUB",
     "unit_string": "",
-    "value_string": "19 200 ₽ ",
-    "discount": {
-      "value": 0.2,
-      "expiration_date": "2026-12-26",
-      "expiration_text": "ещё 1 час",
-      "original_price": 24000.0
-    }
+    "value_string": "24 000 ₽ ",
+    "discount": null
   },
   "137139": {
     "value": 39000.0,
