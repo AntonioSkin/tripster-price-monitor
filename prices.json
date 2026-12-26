@@ -21,10 +21,10 @@
     "discount": null
   },
   "51584": {
-    "value": 4700.0,
+    "value": 4500.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4700 ₽ за одного",
+    "value_string": "4500 ₽ за одного",
     "discount": null
   },
   "85543": {
@@ -40,10 +40,10 @@
     }
   },
   "83542": {
-    "value": 4500.0,
+    "value": 4350.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4500 ₽ за одного",
+    "value_string": "4350 ₽ за одного",
     "discount": null
   },
   "102873": {
@@ -258,7 +258,7 @@
     "discount": {
       "value": 0.1,
       "expiration_date": "2026-12-27",
-      "expiration_text": "ещё 23 часа",
+      "expiration_text": "ещё 22 часа",
       "original_price": 17500.0
     }
   },
