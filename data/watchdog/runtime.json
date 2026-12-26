@@ -640,5 +640,22 @@
     "133922_discount_0.2_2026-12-26": "2026-12-24T19:06:35.804289+00:00",
     "85543_discount_0.15_2026-12-29": "2026-12-26T19:06:15.055923+00:00"
   },
-  "pending": {}
+  "pending": {
+    "58568": {
+      "prepared_at": "2026-12-26T19:06:26.122384+00:00",
+      "price": {
+        "value": 24650.0,
+        "currency": "RUB",
+        "unit_string": "",
+        "value_string": "24 650 ₽ ",
+        "discount": {
+          "value": 0.15,
+          "expiration_date": "2026-12-29",
+          "expiration_text": "ещё 3 дня",
+          "original_price": 29000.0
+        }
+      },
+      "discount_key": "58568_discount_0.15_2026-12-29"
+    }
+  }
 }
