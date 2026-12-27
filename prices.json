@@ -35,7 +35,7 @@
     "discount": {
       "value": 0.15,
       "expiration_date": "2026-12-29",
-      "expiration_text": "ещё 3 дня",
+      "expiration_text": "ещё 47 часов",
       "original_price": 9500.0
     }
   },
@@ -82,7 +82,7 @@
     "discount": {
       "value": 0.15,
       "expiration_date": "2026-12-29",
-      "expiration_text": "ещё 3 дня",
+      "expiration_text": "ещё 47 часов",
       "original_price": 29000.0
     }
   },
@@ -251,16 +251,11 @@
     "discount": null
   },
   "135603": {
-    "value": 15750.0,
+    "value": 17500.0,
     "currency": "RUB",
     "unit_string": "",
-    "value_string": "15 750 ₽ ",
-    "discount": {
-      "value": 0.1,
-      "expiration_date": "2026-12-27",
-      "expiration_text": "ещё 19 минут",
-      "original_price": 17500.0
-    }
+    "value_string": "17 500 ₽ ",
+    "discount": null
   },
   "130498": {
     "value": 19000.0,
