@@ -76,16 +76,11 @@
       "discount": null
     },
     "58568": {
-      "value": 24650.0,
+      "value": 43000.0,
       "currency": "RUB",
       "unit_string": "",
-      "value_string": "24 650 ₽ ",
-      "discount": {
-        "value": 0.15,
-        "expiration_date": "2026-12-29",
-        "expiration_text": "ещё 7 часов",
-        "original_price": 29000.0
-      }
+      "value_string": "43 000 ₽ ",
+      "discount": null
     },
     "70193": {
       "value": 35000.0,
@@ -631,17 +626,5 @@
     "85543_discount_0.15_2026-12-29": "2026-12-26T19:06:15.055923+00:00",
     "58568_discount_0.15_2026-12-29": "2026-12-26T19:06:27.773683+00:00"
   },
-  "pending": {
-    "58568": {
-      "prepared_at": "2026-12-29T12:16:07.080822+00:00",
-      "price": {
-        "value": 43000.0,
-        "currency": "RUB",
-        "unit_string": "",
-        "value_string": "43 000 ₽ ",
-        "discount": null
-      },
-      "discount_key": null
-    }
-  }
+  "pending": {}
 }
