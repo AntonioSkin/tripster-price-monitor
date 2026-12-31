@@ -1,11 +1,14 @@
 {
-  "ok": false,
-  "checked_at": "2026-12-31T19:37:44.912430+00:00",
-  "all_prices_checked": false,
+  "ok": true,
+  "checked_at": "2026-12-31T20:21:40.360301+00:00",
+  "all_prices_checked": true,
   "delivery_complete": true,
   "recovery_safe": true,
   "checked_ids": [
+    51192,
+    57434,
     96862,
+    51584,
     85543,
     83542,
     102873,
@@ -49,10 +52,6 @@
     138507
   ],
   "unavailable_ids": [],
-  "failed_ids": [
-    51192,
-    57434,
-    51584
-  ],
+  "failed_ids": [],
   "uncertain_ids": []
 }
