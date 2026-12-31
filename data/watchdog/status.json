@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checked_at": "2026-12-31T08:51:44.075939+00:00",
+  "checked_at": "2026-12-31T08:54:06.402048+00:00",
   "all_prices_checked": true,
   "delivery_complete": true,
   "recovery_safe": true,
@@ -48,7 +48,8 @@
     136921,
     54102,
     136925,
-    136931
+    136931,
+    138507
   ],
   "unavailable_ids": [],
   "failed_ids": [],
