@@ -322,6 +322,18 @@
       "unit_string": "за одного",
       "value_string": "4900 ₽ за одного",
       "discount": null
+    },
+    "138507": {
+      "value": 29250.0,
+      "currency": "RUB",
+      "unit_string": "",
+      "value_string": "29 250 ₽ ",
+      "discount": {
+        "value": 0.25,
+        "expiration_date": "2027-01-23",
+        "expiration_text": "",
+        "original_price": 39000.0
+      }
     }
   },
   "sent_notifications": {
