@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checked_at": "2027-01-01T18:46:43.651890+00:00",
+  "checked_at": "2027-01-01T19:11:47.281648+00:00",
   "all_prices_checked": true,
   "delivery_complete": true,
   "recovery_safe": true,
@@ -54,5 +54,5 @@
   "unavailable_ids": [],
   "failed_ids": [],
   "uncertain_ids": [],
-  "completed_at": "2027-01-01T18:46:43.651890+00:00"
+  "completed_at": "2027-01-01T19:11:47.281648+00:00"
 }
