@@ -1,16 +1,16 @@
 {
   "51192": {
-    "value": 5500.0,
+    "value": 4600.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "5500 ₽ за одного",
+    "value_string": "4600 ₽ за одного",
     "discount": null
   },
   "57434": {
-    "value": 4300.0,
+    "value": 4500.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4300 ₽ за одного",
+    "value_string": "4500 ₽ за одного",
     "discount": null
   },
   "96862": {
@@ -98,17 +98,17 @@
     "discount": null
   },
   "54971": {
-    "value": 4250.0,
+    "value": 7400.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4250 ₽ за одного",
+    "value_string": "7400 ₽ за одного",
     "discount": null
   },
   "55575": {
-    "value": 4300.0,
+    "value": 7600.0,
     "currency": "RUB",
     "unit_string": "за одного",
-    "value_string": "4300 ₽ за одного",
+    "value_string": "7600 ₽ за одного",
     "discount": null
   },
   "54209": {
